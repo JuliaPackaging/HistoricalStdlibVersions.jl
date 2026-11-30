@@ -20679,7 +20679,7 @@ const STDLIBS_BY_VERSION = [
             "LibGit2",
             UUID("76f85450-5226-5b5a-8eaa-529ad045b433"),
             v"1.11.0",
-            UUID[UUID("ca575930-c2e3-43a9-ace4-1e988b2c1908"), UUID("de0858da-6303-5e67-8744-51eddeeeb8d7"), UUID("e37daf67-58a4-590a-8e99-b0245dd2ffc5"), UUID("ea8e919c-243c-51af-8825-aaa63cd721ce")],
+            UUID[UUID("ca575930-c2e3-43a9-ace4-1e988b2c1908"), UUID("de0858da-6303-5e67-8744-51eddeeeb8d7"), UUID("e37daf67-58a4-590a-8e99-b0245dd2ffc5")],
             UUID[],
         ),
         UUID("e37daf67-58a4-590a-8e99-b0245dd2ffc5") => StdlibInfo(
@@ -20930,7 +20930,7 @@ const STDLIBS_BY_VERSION = [
         UUID("3161d3a3-bdf6-5164-811a-617609db77b4") => StdlibInfo(
             "Zstd_jll",
             UUID("3161d3a3-bdf6-5164-811a-617609db77b4"),
-            v"1.5.7+1",
+            v"1.6.0+1",
             UUID[UUID("8f399da3-3557-5675-b5ff-fb832c97cbdb"), UUID("e66e0078-7015-5450-92f7-15fbd957f2ae")],
             UUID[],
         ),
