@@ -20213,7 +20213,7 @@ const STDLIBS_BY_VERSION = [
         UUID("d55e3150-da41-5e91-b323-ecfd1eec6109") => StdlibInfo(
             "LLD_jll",
             UUID("d55e3150-da41-5e91-b323-ecfd1eec6109"),
-            v"23.1.4+1",
+            v"23.1.4+2",
             UUID[UUID("3161d3a3-bdf6-5164-811a-617609db77b4"), UUID("56f22d72-fd6d-98f1-02f0-08ddc0907c33"), UUID("83775a58-1f1d-513f-b197-d71354ab007a"), UUID("8f36deef-c2a5-5394-99ed-8e07531fb29a"), UUID("8f399da3-3557-5675-b5ff-fb832c97cbdb")],
             UUID[],
         ),
@@ -20325,7 +20325,7 @@ const STDLIBS_BY_VERSION = [
         UUID("14a3606d-f60d-562e-9121-12d972cd8159") => StdlibInfo(
             "MozillaCACerts_jll",
             UUID("14a3606d-f60d-562e-9121-12d972cd8159"),
-            v"2026.11.5",
+            v"2026.12.3",
             UUID[],
             UUID[],
         ),
@@ -20353,7 +20353,7 @@ const STDLIBS_BY_VERSION = [
         UUID("458c3c95-2e84-50aa-8efc-19380b2a3a95") => StdlibInfo(
             "OpenSSL_jll",
             UUID("458c3c95-2e84-50aa-8efc-19380b2a3a95"),
-            v"3.5.9+0",
+            v"3.5.10+0",
             UUID[UUID("56f22d72-fd6d-98f1-02f0-08ddc0907c33"), UUID("8f399da3-3557-5675-b5ff-fb832c97cbdb")],
             UUID[],
         ),
@@ -20500,7 +20500,7 @@ const STDLIBS_BY_VERSION = [
         UUID("3161d3a3-bdf6-5164-811a-617609db77b4") => StdlibInfo(
             "Zstd_jll",
             UUID("3161d3a3-bdf6-5164-811a-617609db77b4"),
-            v"1.5.7+1",
+            v"1.6.0+1",
             UUID[UUID("8f399da3-3557-5675-b5ff-fb832c97cbdb"), UUID("e66e0078-7015-5450-92f7-15fbd957f2ae")],
             UUID[],
         ),
@@ -20514,7 +20514,7 @@ const STDLIBS_BY_VERSION = [
         UUID("8f36deef-c2a5-5394-99ed-8e07531fb29a") => StdlibInfo(
             "libLLVM_jll",
             UUID("8f36deef-c2a5-5394-99ed-8e07531fb29a"),
-            v"23.1.4+1",
+            v"23.1.4+2",
             UUID[UUID("3161d3a3-bdf6-5164-811a-617609db77b4"), UUID("56f22d72-fd6d-98f1-02f0-08ddc0907c33"), UUID("83775a58-1f1d-513f-b197-d71354ab007a"), UUID("8f399da3-3557-5675-b5ff-fb832c97cbdb"), UUID("e66e0078-7015-5450-92f7-15fbd957f2ae")],
             UUID[],
         ),
@@ -20643,7 +20643,7 @@ const STDLIBS_BY_VERSION = [
         UUID("d55e3150-da41-5e91-b323-ecfd1eec6109") => StdlibInfo(
             "LLD_jll",
             UUID("d55e3150-da41-5e91-b323-ecfd1eec6109"),
-            v"23.1.4+1",
+            v"23.1.4+2",
             UUID[UUID("3161d3a3-bdf6-5164-811a-617609db77b4"), UUID("56f22d72-fd6d-98f1-02f0-08ddc0907c33"), UUID("83775a58-1f1d-513f-b197-d71354ab007a"), UUID("8f36deef-c2a5-5394-99ed-8e07531fb29a"), UUID("8f399da3-3557-5675-b5ff-fb832c97cbdb")],
             UUID[],
         ),
@@ -20679,7 +20679,7 @@ const STDLIBS_BY_VERSION = [
             "LibGit2",
             UUID("76f85450-5226-5b5a-8eaa-529ad045b433"),
             v"1.11.0",
-            UUID[UUID("ca575930-c2e3-43a9-ace4-1e988b2c1908"), UUID("de0858da-6303-5e67-8744-51eddeeeb8d7"), UUID("e37daf67-58a4-590a-8e99-b0245dd2ffc5"), UUID("ea8e919c-243c-51af-8825-aaa63cd721ce")],
+            UUID[UUID("ca575930-c2e3-43a9-ace4-1e988b2c1908"), UUID("de0858da-6303-5e67-8744-51eddeeeb8d7"), UUID("e37daf67-58a4-590a-8e99-b0245dd2ffc5")],
             UUID[],
         ),
         UUID("e37daf67-58a4-590a-8e99-b0245dd2ffc5") => StdlibInfo(
@@ -20706,7 +20706,7 @@ const STDLIBS_BY_VERSION = [
         UUID("745a5e78-f969-53e9-954f-d19f2f74f4e3") => StdlibInfo(
             "LibUnwind_jll",
             UUID("745a5e78-f969-53e9-954f-d19f2f74f4e3"),
-            v"1.8.3+1",
+            v"1.8.3+2",
             UUID[UUID("56f22d72-fd6d-98f1-02f0-08ddc0907c33"), UUID("83775a58-1f1d-513f-b197-d71354ab007a"), UUID("8f399da3-3557-5675-b5ff-fb832c97cbdb"), UUID("e66e0078-7015-5450-92f7-15fbd957f2ae")],
             UUID[],
         ),
@@ -20755,7 +20755,7 @@ const STDLIBS_BY_VERSION = [
         UUID("14a3606d-f60d-562e-9121-12d972cd8159") => StdlibInfo(
             "MozillaCACerts_jll",
             UUID("14a3606d-f60d-562e-9121-12d972cd8159"),
-            v"2026.11.5",
+            v"2026.12.3",
             UUID[],
             UUID[],
         ),
@@ -20769,7 +20769,7 @@ const STDLIBS_BY_VERSION = [
         UUID("4536629a-c528-5b80-bd46-f80d51c5b363") => StdlibInfo(
             "OpenBLAS_jll",
             UUID("4536629a-c528-5b80-bd46-f80d51c5b363"),
-            v"0.3.34+1",
+            v"0.3.34+2",
             UUID[UUID("56f22d72-fd6d-98f1-02f0-08ddc0907c33"), UUID("8f399da3-3557-5675-b5ff-fb832c97cbdb"), UUID("e66e0078-7015-5450-92f7-15fbd957f2ae")],
             UUID[],
         ),
@@ -20783,7 +20783,7 @@ const STDLIBS_BY_VERSION = [
         UUID("458c3c95-2e84-50aa-8efc-19380b2a3a95") => StdlibInfo(
             "OpenSSL_jll",
             UUID("458c3c95-2e84-50aa-8efc-19380b2a3a95"),
-            v"3.5.9+0",
+            v"3.5.10+0",
             UUID[UUID("56f22d72-fd6d-98f1-02f0-08ddc0907c33"), UUID("8f399da3-3557-5675-b5ff-fb832c97cbdb")],
             UUID[],
         ),
@@ -20923,14 +20923,14 @@ const STDLIBS_BY_VERSION = [
         UUID("83775a58-1f1d-513f-b197-d71354ab007a") => StdlibInfo(
             "Zlib_jll",
             UUID("83775a58-1f1d-513f-b197-d71354ab007a"),
-            v"1.4.1",
+            v"1.4.2",
             UUID[UUID("8f399da3-3557-5675-b5ff-fb832c97cbdb")],
             UUID[],
         ),
         UUID("3161d3a3-bdf6-5164-811a-617609db77b4") => StdlibInfo(
             "Zstd_jll",
             UUID("3161d3a3-bdf6-5164-811a-617609db77b4"),
-            v"1.5.7+1",
+            v"1.6.0+1",
             UUID[UUID("8f399da3-3557-5675-b5ff-fb832c97cbdb"), UUID("e66e0078-7015-5450-92f7-15fbd957f2ae")],
             UUID[],
         ),
@@ -20944,7 +20944,7 @@ const STDLIBS_BY_VERSION = [
         UUID("8f36deef-c2a5-5394-99ed-8e07531fb29a") => StdlibInfo(
             "libLLVM_jll",
             UUID("8f36deef-c2a5-5394-99ed-8e07531fb29a"),
-            v"23.1.4+1",
+            v"23.1.4+2",
             UUID[UUID("3161d3a3-bdf6-5164-811a-617609db77b4"), UUID("56f22d72-fd6d-98f1-02f0-08ddc0907c33"), UUID("83775a58-1f1d-513f-b197-d71354ab007a"), UUID("8f399da3-3557-5675-b5ff-fb832c97cbdb"), UUID("e66e0078-7015-5450-92f7-15fbd957f2ae")],
             UUID[],
         ),
